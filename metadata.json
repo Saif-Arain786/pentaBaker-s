@@ -1,0 +1,6 @@
+
+{
+  "name": "PentaBaker's",
+  "description": "A web application for a bakery management system that allows users to order pre-designed cakes or build their own custom cake from a variety of options. It includes a complete checkout process and user profile management.",
+  "requestFramePermissions": []
+}
